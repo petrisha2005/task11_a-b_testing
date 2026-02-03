@@ -1,0 +1,10 @@
+A/B Testing Final Recommendation
+
+An A/B test was conducted to compare conversion rates between control and treatment groups.
+
+Control group conversion rate: 0.1204
+Treatment group conversion rate: nan
+P-value from Chi-Square test: 0.2182
+
+Conclusion:
+There is no statistically significant difference between the control and treatment groups. It is recommended to continue with the current version.
